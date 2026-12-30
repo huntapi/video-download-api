@@ -1,14 +1,14 @@
 <p align="center">
-  <a href="https://www.huntapi.com"><img src="images/banner.png" alt="Video Download API by HuntAPI" width="100%"></a>
+  <a href="https://www.huntapi.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=video-download-api"><img src="images/banner.png" alt="Video Download API by HuntAPI" width="100%"></a>
 </p>
 
 # Video Download API
 
-[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/HuntAPI-Get%20an%20API%20key-111827)](https://app.huntapi.com/register) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://docs.huntapi.com) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.gg/CFj3ph8aHU) [![Get API key](https://img.shields.io/badge/HuntAPI-Get%20an%20API%20key-111827)](https://app.huntapi.com/register?utm_source=github&utm_medium=referral&utm_campaign=video-download-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://docs.huntapi.com?utm_source=github&utm_medium=referral&utm_campaign=video-download-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **HuntAPI Video Download API** downloads a video (or only its audio) from a public media URL. The request returns a `job_id`; poll the job until it completes and get a link to the file, plus metadata.
 
-- **Video Download API** — 
+- **Video Download API** — Download a video from a URL via HuntAPI and receive a job id.
 
 Use it to archive media, build content pipelines, feed transcription or AI workflows, or add a download button to your product.
 
@@ -30,7 +30,7 @@ Use it to archive media, build content pipelines, feed transcription or AI workf
 
 ## How it works
 
-1. **Create a HuntAPI account** and copy your API key from the [dashboard](https://app.huntapi.com/register).
+1. **Create a HuntAPI account** and copy your API key from the [dashboard](https://app.huntapi.com/register?utm_source=github&utm_medium=referral&utm_campaign=video-download-api).
 2. **Call `https://api.huntapi.com`** with the header `x-api-key: YOUR_API_KEY`.
 3. **Use the result** in your app — no infrastructure to run.
 
@@ -42,7 +42,7 @@ pip install requests        # Python
 
 ## Video Download API
 
-
+Download a video from a URL via HuntAPI and receive a job id.
 
 `GET https://api.huntapi.com/v1/video/download` · **1 credit per request** · [API reference](https://app.huntapi.com/openapi)
 
@@ -55,6 +55,8 @@ pip install requests        # Python
 | `max_duration` | query | number | — | Maximum duration of the downloaded content in seconds. If the video/audio is longer than this value, only the content up to this duration will be downloaded. |
 | `video_quality` | query | string | — | Desired video quality. Available options: |
 | `video_format` | query | string | — | Desired output format for the video. Available options: |
+| `audio_language` | query | string | — | Language of the audio track. |
+| `audio_region` | query | string | — | Region of the audio track, ISO 3166-1 alpha-2 (`US`, `GB`, `FR`). Requires `audio_language`. |
 | `webhook_url` | query | string | — | URL of the webhook where results will be sent. When specified, the system will attempt to send the response to this URL up to 3 times with a 5-second delay between each attempt. The results will be sent as a POST request… |
 | `webhook_authorization` | query | string | — | Authorization header for the webhook. This parameter allows you to add authentication to your webhook endpoint. This value will be included in the `Authorization` header when making the webhook request to your server. |
 
@@ -175,11 +177,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-Create an account on [HuntAPI](https://app.huntapi.com/register), copy your API key and send it in the `x-api-key` header of every request to `https://api.huntapi.com`.
+Create an account on [HuntAPI](https://app.huntapi.com/register?utm_source=github&utm_medium=referral&utm_campaign=video-download-api), copy your API key and send it in the `x-api-key` header of every request to `https://api.huntapi.com`.
 
 ### How much does a request cost?
 
-Credits per call: `/v1/video/download` **1**. See [HuntAPI pricing](https://www.huntapi.com/pricing).
+Credits per call: `/v1/video/download` **1**. See [HuntAPI pricing](https://www.huntapi.com/pricing?utm_source=github&utm_medium=referral&utm_campaign=video-download-api).
 
 ### Why is the response a job id?
 
@@ -228,18 +230,18 @@ Use HuntAPI from your own language with a typed client:
 ## Support
 
 - 💬 Join the [Discord](https://discord.gg/CFj3ph8aHU) to ask questions and share what you build.
-- 📚 Read the [API reference](https://docs.huntapi.com).
-- 🔑 [Get your API key](https://app.huntapi.com/register).
+- 📚 Read the [API reference](https://docs.huntapi.com?utm_source=github&utm_medium=referral&utm_campaign=video-download-api).
+- 🔑 [Get your API key](https://app.huntapi.com/register?utm_source=github&utm_medium=referral&utm_campaign=video-download-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.huntapi.com">
+  <a href="https://www.huntapi.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=video-download-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="HuntAPI" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.huntapi.com">HuntAPI</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.huntapi.com?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=video-download-api">HuntAPI</a>. Examples are released under the MIT license.</sub>
 </p>
